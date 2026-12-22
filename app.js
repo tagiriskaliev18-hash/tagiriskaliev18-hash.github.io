@@ -339,8 +339,8 @@
         if (!tall) {
           W = Math.min((vh - NAV - cap - 10) / .675, vw * .96 / .84, 1560);
           if (!(this.cur > .01) || !P.edge) P.edge = Math.max.apply(0, lines.map(rightOf));
-          var edge = P.edge, rw = Math.min((vw - 14 - edge - 26) / .834, (vh - NAV - 20) / .675, 1200);
-          P = { edge: edge, rest: [edge + 26 + rw * .417 + Math.max(0, vw - 14 - edge - 26 - rw * .834) / 2, NAV + (vh - NAV) / 2, rw / W], mid: [vw / 2, NAV + cap + .5 * .675 * W], side: [vw * .39, NAV + cap + .52 * .675 * W, .86] };
+          var edge = P.edge, rw = Math.min((vw - 26 - edge - 26) / .834, (vh - NAV - 20) / .675, 1200);
+          P = { edge: edge, rest: [edge + 26 + rw * .417 + Math.max(0, vw - 26 - edge - 26 - rw * .834) / 2, NAV + (vh - NAV) / 2, rw / W], mid: [vw / 2, NAV + cap + .5 * .675 * W], side: [vw * .39, NAV + cap + .52 * .675 * W, .86] };
           var ph = Math.min((vh - NAV - cap - 10) / .9, 1100);
           tel.size(ph / 1.9); P.tel = [vw * .765, NAV + cap + .45 * ph];
         } else {
