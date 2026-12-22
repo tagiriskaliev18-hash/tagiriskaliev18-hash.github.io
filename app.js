@@ -104,7 +104,7 @@
   function wake() { if (!raf) raf = requestAnimationFrame(loop); }
   function loop(t) {
     raf = 0;
-    var dt = last ? Math.min(50, t - last) : 16, more = false, y = window.pageYOffset;
+    var dt = last ? Math.min(160, t - last) : 16, more = false, y = window.pageYOffset;
     last = t;
     tracks.forEach(function (tr) {
       var goal = clamp((y - tr.from) / (tr.to - tr.from), 0, 1), off = y < tr.from - vh * 1.2 || y > tr.to + vh * 1.2;
